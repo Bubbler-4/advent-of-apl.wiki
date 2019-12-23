@@ -7,6 +7,10 @@ We could use PCRE regex to process string inputs, but it's pretty heavy. In the 
 * `dfns.words`: given a specification of words, returns the string chunked into words and non-words.
 * `dfns.segs`: given a list of non-word chars, returns the string chunked into words (non-words are discarded).
 
+### Challenges with command specs
+
+There are two main ways to run commands: if-else chain and eval. In challenges with many different commands, it's more elegant (and usually faster) to use **eval** on the command's keyword.
+
 ## Performance
 
 ### `dfns.cmpx expr1 expr2 .. exprn`
